@@ -18,6 +18,8 @@ Usage: bun run wrapped [options]
   --out <dir>        output directory (default: artifacts)
   --locale <locale>  image language, repeatable (default: ja and en)
   --timezone <name>  time zone for days and hours (default: this machine's)
+  --card-spend       show the amount at API prices on the share card,
+                     instead of the most prompts in one thread
   --no-images        write the JSON files only
   --help             show this text`;
 
@@ -28,6 +30,7 @@ function readOptions() {
         out: { type: "string", default: "artifacts" },
         locale: { type: "string", multiple: true, default: ["ja", "en"] },
         timezone: { type: "string", default: Intl.DateTimeFormat().resolvedOptions().timeZone },
+        "card-spend": { type: "boolean", default: false },
         "no-images": { type: "boolean", default: false },
         help: { type: "boolean", default: false },
       },
@@ -103,12 +106,16 @@ async function main() {
   }
 
   if (options["no-images"]) return;
+  if (options["card-spend"] && !report.spend) {
+    console.log("--card-spend had no effect: there is not enough spend to show");
+  }
   for (const locale of options.locale) {
     const paths = await renderWrapped({
       report,
       outDir: join(out, "wrapped", locale),
       locale,
       timeZone: options.timezone,
+      cardSpend: options["card-spend"],
     });
     console.log(`${locale}: ${paths.length} images\n${paths.join("\n")}`);
   }

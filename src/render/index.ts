@@ -15,6 +15,7 @@ export interface RenderWrappedOptions {
   readonly appearance?: Appearance;
   readonly timeZone?: string;
   readonly bundle?: WebBundle;
+  readonly cardSpend?: boolean;
 }
 
 export const CARD_NAMES = [
@@ -30,7 +31,7 @@ const LANDSCAPE = { width: 1600, height: 900 };
 const PORTRAIT = { width: 900, height: 1548 };
 const OWN_FILE = /^(?:slide-\d{2}-[A-Za-z]+|card-(?:landscape|portrait)-(?:dark|light))\.png$/u;
 
-type Shared = Pick<RenderWrappedOptions, "report" | "locale" | "timeZone"> & { readonly bundle: WebBundle };
+type Shared = Pick<RenderWrappedOptions, "report" | "locale" | "timeZone" | "cardSpend"> & { readonly bundle: WebBundle };
 
 async function renderCard(browser: Browser, shared: Shared, name: (typeof CARD_NAMES)[number], outDir: string) {
   const story = await openStory(browser, {
@@ -64,6 +65,7 @@ export async function renderWrapped(options: RenderWrappedOptions): Promise<stri
   const shared: Shared = {
     report,
     locale,
+    cardSpend: options.cardSpend ?? false,
     bundle: options.bundle ?? (await webBundle()),
     ...(options.timeZone ? { timeZone: options.timeZone } : {}),
   };

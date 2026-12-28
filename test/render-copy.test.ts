@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { DEMO_TIME_ZONE, demoReport } from "../src/demo/history.ts";
 import { demoVariants } from "../src/demo/variants.ts";
 import { buildBundle, webBundle } from "../src/render/bundle.ts";
-import { launchBrowser, openStory } from "../src/render/story.ts";
+import { launchBrowser, openStory, toFinale } from "../src/render/story.ts";
 import { applyCopyChanges, COPY_CHANGES } from "../src/ui/copyChanges.ts";
 import { copyDoc } from "../src/ui/copyDoc.ts";
 
@@ -79,6 +79,40 @@ describe("文言の差し替え", () => {
 
   it("docs/copy-changes.md が対応表と同じ", async () => {
     expect(await readFile(new URL("../docs/copy-changes.md", import.meta.url), "utf8")).toBe(copyDoc());
+  });
+
+  describe.each([
+    ["en", "$1,235+", "at API prices", /in one thread/u],
+    ["ja", "$1,235+", "API 価格換算", /1スレッド/u],
+  ] as const)("カードの金額 %s", (locale, amount, label, thread) => {
+    const demo = demoReport();
+    const { spend, ...withoutSpend } = { ...demo, spend: { ...demo.spend!, totalUsd: 1234.56 } };
+    it.each([
+      ["cardSpend を付けると金額の枠になる", { ...demo, spend }, true, true],
+      ["cardSpend を付けなければ元の枠のまま", { ...demo, spend }, false, false],
+      ["spend が無ければ cardSpend を付けても元の枠のまま", withoutSpend, true, false],
+    ] as const)("%s", { timeout: 60_000 }, async (_, report, cardSpend, shown) => {
+      const browser = await launchBrowser();
+      try {
+        const story = await openStory(browser, {
+          bundle: await webBundle(),
+          report,
+          locale,
+          appearance: "dark",
+          viewport: { width: 1600, height: 900 },
+          deviceScaleFactor: 1,
+          timeZone: DEMO_TIME_ZONE,
+          cardSpend,
+        });
+        await toFinale(story);
+        const texts = await story.page.locator(".hz-beat text").allTextContents();
+        expect(texts.includes(amount)).toBe(shown);
+        expect(texts.includes(label)).toBe(shown);
+        expect(texts.some((text) => thread.test(text))).toBe(!shown);
+      } finally {
+        await browser.close();
+      }
+    });
   });
 
   describe.concurrent.each(["en", "ja"] as const)("%s", (locale) => {

@@ -107,7 +107,7 @@ export async function buildBundle(
     logLevel: "silent",
     plugins: [providerLogos, copyChanges(changes, loaded)],
     define: { "process.env.NODE_ENV": '"production"' },
-    alias: { "~/lib/utils": join(WRAPPED, "mobileWrappedUtilsShim.ts"), "~": WEB },
+    alias: { "#card-bars": join(ROOT, "src/ui/cardBars.ts"), "~/lib/utils": join(WRAPPED, "mobileWrappedUtilsShim.ts"), "~": WEB },
   });
   const needed = changes.length === 0 ? [] : ["shareCard.ts", ...changes.map(({ file }) => file)];
   for (const file of needed) {

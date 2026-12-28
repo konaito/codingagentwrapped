@@ -2,6 +2,7 @@ import type { WrappedReport } from "@t3tools/shared/wrappedReport";
 import { type Browser, chromium, type LaunchOptions, type Page } from "playwright-core";
 
 import { UserError } from "../userError.ts";
+import { CARD_SPEND_FLAG } from "../ui/copyChanges.ts";
 import type { WebBundle } from "./bundle.ts";
 import { interCss } from "./fonts.ts";
 
@@ -16,6 +17,7 @@ export interface StoryOptions {
   readonly deviceScaleFactor?: number;
   readonly timeZone?: string | undefined;
   readonly animated?: boolean;
+  readonly cardSpend?: boolean;
 }
 
 export interface Story {
@@ -111,6 +113,7 @@ export async function openStory(browser: Browser, options: StoryOptions): Promis
       __WRAPPED_APPEARANCE__: appearance,
       __WRAPPED_LOCALE__: locale,
       __WRAPPED_TRANSLATIONS__: translations ?? {},
+      [CARD_SPEND_FLAG]: options.cardSpend ?? false,
     },
   );
   await page.addScriptTag({ content: bundle.js });

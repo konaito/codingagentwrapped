@@ -35,6 +35,7 @@ The images are written to `artifacts/wrapped/en/`: four share cards (landscape a
 | `--out <dir>` | Output directory | `artifacts` |
 | `--locale <locale>` | Image language, repeatable: `en`, `de`, `es`, `fr`, `ja`, `ko`, `pl`, `pt-BR`, `ru`, `sv`, `zh` | `ja` and `en` |
 | `--timezone <name>` | Time zone for days and hours | This machine's setting |
+| `--card-spend` | Show your yearly amount at API prices on the share cards, instead of the most prompts in one thread. Check that you are fine with sharing the amount | Off |
 | `--no-images` | Count only, without drawing | Off |
 
 In languages other than English and Japanese, the sentences this project changed appear in English.
@@ -101,7 +102,7 @@ Original history files are not modified. The following stays in the output direc
 
 `vendor/t3code/` holds files from pingdotgg/t3code v0.1.18 (commit `54edf6af83e72fefa86c2977afdd762b9075101c`). `MANIFEST.json` lists the SHA-256 of each original and each copy, and a test checks that the files that decide the counting are identical to the originals.
 
-Some sentences in the images were changed because the numbers cover every tool. The share card says "Coding Agent" where T3 Code shows its logo. The full list is in [docs/copy-changes.md](docs/copy-changes.md) (in Japanese, with the English sentences).
+Some sentences in the images were changed because the numbers cover every tool. The share card says "Coding Agent" where T3 Code shows its logo. Unlike in T3 Code, the height of each bar in the card's monthly chart shows the number of prompts. The full list is in [docs/copy-changes.md](docs/copy-changes.md) (in Japanese, with the English sentences).
 
 ## Development
 

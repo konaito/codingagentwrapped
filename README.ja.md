@@ -35,6 +35,7 @@ bun run wrapped --locale ja
 | `--out <dir>` | 出力先 | `artifacts` |
 | `--locale <言語>` | 画像の言語。くり返して指定できる。`en`、`de`、`es`、`fr`、`ja`、`ko`、`pl`、`pt-BR`、`ru`、`sv`、`zh` | `ja`と`en` |
 | `--timezone <名前>` | 日と時刻を決める時間帯 | この機械の設定 |
+| `--card-spend` | 共有カードの「1スレッドのプロンプト数」の枠を、1年分のAPI換算額に替える。金額を見せてよいか確かめてから共有する | なし |
 | `--no-images` | 集計だけを行う | なし |
 
 英語と日本語のほかの言語では、このツールで変えた文が英語で出ます。
@@ -101,7 +102,7 @@ T3 Codeは、T3 Codeの中で人が送ったプロンプトだけを数えます
 
 `vendor/t3code/`に、pingdotgg/t3codeのv0.1.18（コミット`54edf6af83e72fefa86c2977afdd762b9075101c`）から写したファイルがあります。`MANIFEST.json`に、元のファイルと写したファイルのSHA-256があります。数え方を決めるファイルが元と同じことは、試験で確かめています。
 
-数字が全ツールの合計なので、画像の文の一部を変えました。共有カードでは、T3 Codeのロゴの場所に「Coding Agent」と出ます。変えた文の一覧は[docs/copy-changes.md](docs/copy-changes.md)にあります。
+数字が全ツールの合計なので、画像の文の一部を変えました。共有カードでは、T3 Codeのロゴの場所に「Coding Agent」と出ます。本家と違い、カードの月別グラフは高さが件数を表します。変えた文の一覧は[docs/copy-changes.md](docs/copy-changes.md)にあります。
 
 ## 開発
 

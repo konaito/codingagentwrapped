@@ -1,4 +1,4 @@
-import { CARD_NAME, COPY_CHANGES, KEPT_COPY } from "./copyChanges.ts";
+import { CARD_NAME, CARD_SPEND_COPY, COPY_CHANGES, KEPT_COPY } from "./copyChanges.ts";
 
 const row = (...cells: ReadonlyArray<string>) => `| ${cells.map((cell) => cell.replaceAll("|", "\\|")).join(" | ")} |`;
 
@@ -21,6 +21,21 @@ export function copyDoc(): string {
     "## カードの名前",
     "",
     `共有カードの左上にあるT3 Codeのロゴ（図形の「T3」と文字の「Code」）は、「${CARD_NAME}」という文字に置き換えます。画像の数字は全ツールの合計だからです。`,
+    "",
+    "## カードの月別グラフ",
+    "",
+    "本家は全部の月を同じ高さの帯で描き、色で割合だけを表します。このツールは、棒の高さをその月のプロンプトの件数に比例させ、棒の中の色で割合を表します。縦軸は0から始まり、いちばん多い月が枠の高さいっぱいになります。記録の期間が短いときは、週か日ごとの棒になります。件数が少なくて割合を出さない期間は、灰色の棒で件数だけを表します。「乗り換え」のスライドのグラフは本家のままです。",
+    "",
+    "## `--card-spend`を付けたときだけ変わる枠",
+    "",
+    "共有カードの「1つのスレッドで最多のプロンプト数」の枠を、金額の枠に替えます。この枠が無い記録では、完了したスレッド数の枠を替えるか、枠を足します。金額は`report.spend.totalUsd`（全ツールの合計）で、金額のスライドと同じ丸め方をします。スライドの「at least」にあたる印として、数字の後ろに「+」を付けます。金額の記録が無いときは元の枠のまま出します。",
+    "",
+    row("", "元の枠", "金額の枠"),
+    row("---", "---", "---"),
+    row("en", `{n} ${CARD_SPEND_COPY.en.before}`, `{usd}+ ${CARD_SPEND_COPY.en.after}`),
+    row("ja", `{n} ${CARD_SPEND_COPY.ja.before}`, `{usd}+ ${CARD_SPEND_COPY.ja.after}`),
+    "",
+    "本家はカードに金額を出しません。利用者が気づかずに金額を共有しないよう、既定では付けません。",
     "",
     `## T3 Codeと書いたまま残した文（${KEPT_COPY.length}件）`,
     "",

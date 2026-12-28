@@ -345,6 +345,90 @@ const CARD_NAME_EDITS: ReadonlyArray<readonly [from: string, to: string]> = [
   ],
 ];
 
+/** 本家のグラフは全部の月が同じ高さなので、件数に比例する高さの積み上げ棒に替える。 */
+const CARD_BARS_EDITS: ReadonlyArray<readonly [from: string, to: string]> = [
+  ['import * as format from "./format";\n', 'import * as format from "./format";\nimport { cardBars } from "#card-bars";\n'],
+  [
+    "    families.forEach(({ start, shares }, index) => {\n",
+    "    const bars = cardBars(report, room, FAMILIES);\n    families.forEach(({ start }, index) => {\n",
+  ],
+  [
+    `      let y = chartBottom;
+      if (shares) {
+        for (const family of FAMILIES) {
+          const height = (shares[family] ?? 0) * room;
+          if (height < 1) continue;
+          y -= height;
+          o.push({
+            k: "rect",
+            x,
+            y: y + 2,
+            w: step - 8,
+            h: Math.max(1, height - 4),
+            r: 7,
+            fill: familyColor(family, true),
+          });
+        }
+      }
+`,
+    `      for (const { family, bottom, height } of bars[index]!) {
+        o.push({
+          k: "rect",
+          x,
+          y: chartBottom - bottom - height,
+          w: step - 8,
+          h: height,
+          r: 0,
+          fill: family ? familyColor(family, true) : "rgba(244,239,230,.3)",
+        });
+      }
+`,
+  ],
+];
+
+/** `openStory` がページに置く、カードに金額を出すかどうかの値の名前。 */
+export const CARD_SPEND_FLAG = "__WRAPPED_CARD_SPEND__";
+
+export const CARD_SPEND_COPY = {
+  key: "all-tools.card.spend",
+  en: { before: "prompts in one thread", after: "at API prices" },
+  ja: { before: "プロンプト（1スレッド）", after: "API 価格換算" },
+} as const;
+
+const CARD_SPEND_EDITS: Readonly<Record<string, ReadonlyArray<readonly [from: string, to: string]>>> = {
+  "WrappedStory.tsx": [
+    [
+      "    threads: gt`${plural({ count: report.settledThreads }",
+      `    spend:
+      (window as any).${CARD_SPEND_FLAG} && report.spend
+        ? {
+            value: format.dollars(report.spend.totalUsd, locale).replace(/\\d(?=\\D*$)/u, "$&+"),
+            label: gt({ $_hash: "${CARD_SPEND_COPY.key}" })\`${CARD_SPEND_COPY.en.after}\`,
+          }
+        : null,
+    threads: gt\`\${plural({ count: report.settledThreads }`,
+    ],
+  ],
+  "shareCard.ts": [
+    ["  readonly threads: string;\n", "  readonly threads: string;\n  readonly spend: { readonly value: string; readonly label: string } | null;\n"],
+    [
+      `report.longestThread
+    ? { value: report.longestThread.prompts, label: copy.longestThread }
+    : report.settledThreads > 0
+      ? { value: report.settledThreads, label: copy.threads }
+      : null;`,
+      `copy.spend
+    ? copy.spend
+    : report.longestThread
+      ? { value: format.count(report.longestThread.prompts, copy.locale), label: copy.longestThread }
+      : report.settledThreads > 0
+        ? { value: format.count(report.settledThreads, copy.locale), label: copy.threads }
+        : null;`,
+    ],
+    ["format.count(secondStat.value, copy.locale)", "secondStat.value"],
+  ],
+};
+
 const COPY_FILES: ReadonlyArray<string> = ["slides.tsx", "WrappedStory.tsx", "stage.tsx", "titles.ts"] satisfies CopyFile[];
 const CLAIMS = /T3 Code|\bpeople\b|\beveryone\b/iu;
 
@@ -357,15 +441,24 @@ const replaceOnce = (text: string, from: string, to: string, where: string) => {
 const withoutComments = (text: string) =>
   text.replace(/\/\*[\s\S]*?\*\//gu, "").replace(/^\s*\/\/.*$/gmu, "");
 
+const applySpendEdits = (file: string, source: string) =>
+  (CARD_SPEND_EDITS[file] ?? []).reduce(
+    (text, [from, to]) => replaceOnce(text, from, to, `${file} カードの金額`),
+    source,
+  );
+
 export function applyCopyChanges(
   file: string,
   source: string,
   changes: ReadonlyArray<CopyChange> = COPY_CHANGES,
 ): string {
   if (file === "shareCard.ts") {
-    return CARD_NAME_EDITS.reduce(
-      (text, [from, to]) => replaceOnce(text, from, to, "shareCard.ts カードの名前"),
-      source,
+    return applySpendEdits(
+      file,
+      [...CARD_NAME_EDITS, ...CARD_BARS_EDITS].reduce(
+        (text, [from, to]) => replaceOnce(text, from, to, "shareCard.ts カードの名前とグラフ"),
+        source,
+      ),
     );
   }
   if (!COPY_FILES.includes(file)) return source;
@@ -385,8 +478,11 @@ export function applyCopyChanges(
     .split("\n")
     .find((line) => CLAIMS.test(line));
   if (missed) throw new Error(`${file}: 直すか残すかを決めていない文がある: ${missed.trim()}`);
-  return changed;
+  return applySpendEdits(file, changed);
 }
 
 export const jaOverrides = (): Record<string, unknown> =>
-  Object.fromEntries(COPY_CHANGES.map(({ key, jaEntry }) => [key, jaEntry]));
+  Object.fromEntries([
+    ...COPY_CHANGES.map(({ key, jaEntry }) => [key, jaEntry]),
+    [CARD_SPEND_COPY.key, CARD_SPEND_COPY.ja.after],
+  ]);

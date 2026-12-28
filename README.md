@@ -17,7 +17,7 @@ The images below were made from invented data.
 - [Bun](https://bun.sh/)
 - Google Chrome, or the headless browser installed by `bunx playwright-core install chromium-headless-shell`
 
-It has been run on macOS only. Linux and Windows are untested.
+It has been run on macOS with Bun 1.4.4 only. Linux and Windows are untested.
 
 ## Usage
 
@@ -95,6 +95,7 @@ Original history files are not modified. The following stays in the output direc
 - Cursor inputs without a timestamp are not counted
 - Prompts from a phone can be recognized only in T3 Code
 - Only the history on this machine is counted
+- T3 Code shows no Wrapped for fewer than 20 prompts. This tool draws images from one prompt up, so they can look sparse
 
 ## Relation to T3 Code
 

@@ -11,7 +11,7 @@ Product names and logos (Claude, Codex, OpenAI, Gemini, Cursor, Grok, OpenCode, 
 
 ## react (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
@@ -34,11 +34,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## react-dom (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
@@ -61,11 +61,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## scheduler (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
@@ -88,11 +88,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## lucide-react (ISC)
 
-```text
+~~~~text
 ISC License
 
 Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2026 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2026.
@@ -133,11 +133,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## tailwindcss (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright (c) Tailwind Labs, Inc.
@@ -160,11 +160,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## tailwind-merge (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright (c) 2021 Dany Castillo
@@ -187,11 +187,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## clsx (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright (c) Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
@@ -202,11 +202,11 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-```
+~~~~
 
 ## class-variance-authority (Apache-2.0)
 
-```text
+~~~~text
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -398,11 +398,11 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
    See the License for the specific language governing permissions and
    limitations under the License.
 
-```
+~~~~
 
 ## @base-ui/react (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright (c) 2019 Material-UI SAS
@@ -425,11 +425,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## @base-ui/utils (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright (c) 2019 Material-UI SAS
@@ -452,11 +452,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## effect (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright (c) 2023 Effectful Technologies Inc
@@ -479,11 +479,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 Notices shipped with effect:
 
-```text
+~~~~text
 # Third-party notices
 
 This package is licensed under the [MIT license](LICENSE).
@@ -634,11 +634,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-```
+~~~~
 
 ## @noble/hashes (MIT)
 
-```text
+~~~~text
 The MIT License (MIT)
 
 Copyright (c) 2022 Paul Miller (https://paulmillr.com)
@@ -660,11 +660,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
-```
+~~~~
 
 ## gt-react (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright 2025 General Translation, Inc.
@@ -687,11 +687,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## gt-i18n (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright 2025 General Translation, Inc.
@@ -714,11 +714,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## generaltranslation (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright 2025 General Translation, Inc.
@@ -741,11 +741,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## @generaltranslation/react-core (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright 2025 General Translation, Inc.
@@ -768,11 +768,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## @generaltranslation/web (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright 2026 General Translation, Inc.
@@ -795,11 +795,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## @generaltranslation/format (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright 2025 General Translation, Inc.
@@ -822,11 +822,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 ## @generaltranslation/icu (MIT)
 
-```text
+~~~~text
 MIT License
 
 Copyright 2025 General Translation, Inc.
@@ -849,11 +849,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-```
+~~~~
 
 Notices shipped with @generaltranslation/icu:
 
-```text
+~~~~text
 # Third-party notices
 
 Compatibility behavior and selected regression cases are adapted from the
@@ -912,4 +912,4 @@ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
 ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-```
+~~~~

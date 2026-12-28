@@ -17,7 +17,7 @@ T3 Codeの公式のツールではありません。
 - [Bun](https://bun.sh/)
 - Google Chrome。または、`bunx playwright-core install chromium-headless-shell`で入るブラウザ
 
-動かして確かめたのはmacOSだけです。LinuxとWindowsでは確かめていません。
+動かして確かめたのはmacOSとBun 1.4.4の組み合わせだけです。LinuxとWindowsでは確かめていません。
 
 ## 使い方
 
@@ -95,6 +95,7 @@ T3 Codeは、T3 Codeの中で人が送ったプロンプトだけを数えます
 - 日時の無いCursorの入力は数えません
 - スマートフォンからの入力は、T3 Codeの履歴でだけ見分けられます
 - 数えるのは、実行した機械にある履歴だけです
+- T3 Codeは、プロンプトが20件未満だとWrappedを出しません。このツールは1件から画像を出すので、少ないと空きの多い画像になります
 
 ## T3 Codeとの関係
 

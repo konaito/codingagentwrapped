@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ESNext", "module": "ESNext", "moduleResolution": "bundler", "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx", "strict": true, "noUncheckedIndexedAccess": true, "skipLibCheck": true, "noEmit": true,
+    "allowImportingTsExtensions": true, "resolveJsonModule": true, "types": ["bun"],
+    "paths": {
+      "@t3tools/contracts/settings": ["./src/shims/settings.ts"],
+      "vite-plus/test": ["./src/shims/vitePlusTest.ts"],
+      "@t3tools/contracts/*": ["./vendor/t3code/packages/contracts/src/*"],
+      "@t3tools/shared/*": ["./vendor/t3code/packages/shared/src/*"],
+      "@t3tools/provider-core/server/*": ["./vendor/t3code/packages/provider-core/src/server/*"]
+    }
+  },
+  "include": ["src", "test", "scripts"]
+}

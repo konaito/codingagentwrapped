@@ -1,0 +1,24 @@
+{
+  "apps/server/src/provider/Drivers/claudeUsage.ts": {
+    "cutBefore": "export const claudeUsageReader",
+    "dropImportsOf": [
+      "@t3tools/contracts/settings",
+      "effect/Effect",
+      "effect/Path",
+      "@t3tools/provider-core/server/pathExpansion",
+      "@t3tools/shared/HostProcess"
+    ]
+  },
+  "apps/server/src/provider/Drivers/codexUsage.ts": {
+    "cutBefore": "export const codexUsageReader",
+    "dropImportsOf": [
+      "../../config.ts",
+      "../../usage/CodexSampleUsage.ts",
+      "@t3tools/contracts/settings",
+      "effect/Effect",
+      "effect/Path",
+      "../../usage/CodexUsageHistory.ts",
+      "./CodexHomeLayout.ts"
+    ]
+  }
+}

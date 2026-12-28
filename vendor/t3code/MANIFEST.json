@@ -1,0 +1,207 @@
+{
+  "repository": "pingdotgg/t3code",
+  "tag": "v0.1.18",
+  "commit": "54edf6af83e72fefa86c2977afdd762b9075101c",
+  "files": {
+    "LICENSE": {
+      "upstream": "935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43",
+      "vendored": "935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43"
+    },
+    "packages/contracts/src/wrapped.ts": {
+      "upstream": "1174014c0ea587faf29df559dcf92320d5911d8031fdf1c86036cc58f571d001",
+      "vendored": "1174014c0ea587faf29df559dcf92320d5911d8031fdf1c86036cc58f571d001"
+    },
+    "packages/contracts/src/baseSchemas.ts": {
+      "upstream": "e830a0cdf864ccab6d8734d3bc0ded1d8d1b9c495fb3ac95912aa473e9c5468d",
+      "vendored": "e830a0cdf864ccab6d8734d3bc0ded1d8d1b9c495fb3ac95912aa473e9c5468d"
+    },
+    "packages/contracts/src/usage.ts": {
+      "upstream": "db75e340d2834019a043ee44887ec0e31c24f49bd0db251aaf21bbf804574e14",
+      "vendored": "db75e340d2834019a043ee44887ec0e31c24f49bd0db251aaf21bbf804574e14"
+    },
+    "packages/contracts/src/environment.ts": {
+      "upstream": "aa13433fdc2e89b903ac11d92558fe3044c9a2eb2589f75cd19ad9dfe476130c",
+      "vendored": "aa13433fdc2e89b903ac11d92558fe3044c9a2eb2589f75cd19ad9dfe476130c"
+    },
+    "packages/contracts/src/sourceControl.ts": {
+      "upstream": "f42f46224cbd24080f7b02e01f7fcb329ef1b74eb29cb7ad8b28b299cd1379b3",
+      "vendored": "f42f46224cbd24080f7b02e01f7fcb329ef1b74eb29cb7ad8b28b299cd1379b3"
+    },
+    "packages/contracts/src/vcs.ts": {
+      "upstream": "93138727096a1a9dd15b673cf724db8b0bc14c85493b2ec214fb8509f3f06ca7",
+      "vendored": "93138727096a1a9dd15b673cf724db8b0bc14c85493b2ec214fb8509f3f06ca7"
+    },
+    "packages/contracts/src/providerInstance.ts": {
+      "upstream": "8266c5150498e32a97443043b1c73ff2a554979c6453c57ee01fb1998f87224c",
+      "vendored": "8266c5150498e32a97443043b1c73ff2a554979c6453c57ee01fb1998f87224c"
+    },
+    "packages/contracts/src/secretReference.ts": {
+      "upstream": "21e7ad0b752e843220ed037011ee108f4475208b8e99fc89b7360c144d5277a6",
+      "vendored": "21e7ad0b752e843220ed037011ee108f4475208b8e99fc89b7360c144d5277a6"
+    },
+    "packages/shared/src/wrappedReport.ts": {
+      "upstream": "fb9982220eda9bc52643d73f43173c9346ba851d86c2d36f341ade55800ec6ea",
+      "vendored": "fb9982220eda9bc52643d73f43173c9346ba851d86c2d36f341ade55800ec6ea"
+    },
+    "packages/shared/src/wrappedEveryone.ts": {
+      "upstream": "efdc789865e5a00725c66327360fe24af55f654597ece30c188815e577aed520",
+      "vendored": "efdc789865e5a00725c66327360fe24af55f654597ece30c188815e577aed520"
+    },
+    "packages/shared/src/wrappedMachines.ts": {
+      "upstream": "424f5233e45eb618513f9a93a0d57c5b35be8a6061fbdae49a56061b0907575c",
+      "vendored": "424f5233e45eb618513f9a93a0d57c5b35be8a6061fbdae49a56061b0907575c"
+    },
+    "packages/shared/src/usageFormat.ts": {
+      "upstream": "75e97f9bffb004432fd3a76be4ccf85da3582e497fc286fd67d7aabe38fc90d5",
+      "vendored": "75e97f9bffb004432fd3a76be4ccf85da3582e497fc286fd67d7aabe38fc90d5"
+    },
+    "packages/shared/src/usageMerge.ts": {
+      "upstream": "030143bffcb8b19c5b79057ec78455e344b9e0ff166b6ce99e5081b147734457",
+      "vendored": "030143bffcb8b19c5b79057ec78455e344b9e0ff166b6ce99e5081b147734457"
+    },
+    "packages/shared/src/usageMerge.test.ts": {
+      "upstream": "cccf97b220afa37fd3b54eb7f06ff26cddd95a4e59d55844cdcaf949850e019c",
+      "vendored": "cccf97b220afa37fd3b54eb7f06ff26cddd95a4e59d55844cdcaf949850e019c"
+    },
+    "packages/provider-core/src/server/usage.ts": {
+      "upstream": "2b97d63d508604ff4bc6db0378d1203e6cc79cda8c4dcddf77e0eb0ccfaccc5f",
+      "vendored": "2b97d63d508604ff4bc6db0378d1203e6cc79cda8c4dcddf77e0eb0ccfaccc5f"
+    },
+    "apps/server/src/usage/usagePricing.ts": {
+      "upstream": "15fc51722c26d24708d9f477012b380b01c17b8660dfa252e5504f8f63b95378",
+      "vendored": "15fc51722c26d24708d9f477012b380b01c17b8660dfa252e5504f8f63b95378"
+    },
+    "apps/server/src/usage/usagePricing.test.ts": {
+      "upstream": "aeadc77096d3b4dfb971019deea74c88184955ec16f10e6aa1f9af506506bd73",
+      "vendored": "aeadc77096d3b4dfb971019deea74c88184955ec16f10e6aa1f9af506506bd73"
+    },
+    "apps/server/src/usage/grokTranscriptUsage.ts": {
+      "upstream": "2ff9835cd84b8a93f8f0cb5af8a848e2c89b029d98059fe5550b1bf93b65beee",
+      "vendored": "2ff9835cd84b8a93f8f0cb5af8a848e2c89b029d98059fe5550b1bf93b65beee"
+    },
+    "apps/server/src/usage/grokTranscriptUsage.test.ts": {
+      "upstream": "ec8fa2eb05f0aaf38f0e43cac9066834084e16912f91a70b4a8656606921bc88",
+      "vendored": "ec8fa2eb05f0aaf38f0e43cac9066834084e16912f91a70b4a8656606921bc88"
+    },
+    "apps/server/src/provider/Drivers/claudeUsage.ts": {
+      "upstream": "3c9fc0b7739ef9045f015ee8ea2019479242ea2c6d478fcf992291386b50816b",
+      "vendored": "924e815a3b6f4fd111a6c81ba457b57fc429b4c5ac2ba6cf616dd9f5e50b1c19"
+    },
+    "apps/server/src/provider/Drivers/claudeUsage.test.ts": {
+      "upstream": "ffe615ff9d79235d4bdbf9d36e3d6234df4a9c05be3c178521a55461af7d6358",
+      "vendored": "ffe615ff9d79235d4bdbf9d36e3d6234df4a9c05be3c178521a55461af7d6358"
+    },
+    "apps/server/src/provider/Drivers/codexUsage.ts": {
+      "upstream": "c4dc54d0c7e8bb6acae15a6145bdc49767407afa86587aa02d9b578996943331",
+      "vendored": "c6206179a60f45d2a9f5b562568e81456206709eef97699068a83a1dc1cb5360"
+    },
+    "apps/server/src/provider/Drivers/codexUsage.test.ts": {
+      "upstream": "0e2f08897547c3cb675eb69655cfe2a9d87631cd754494f41dae437f6faded32",
+      "vendored": "0e2f08897547c3cb675eb69655cfe2a9d87631cd754494f41dae437f6faded32"
+    },
+    "apps/server/src/provider/model-manifest.json": {
+      "upstream": "8406f12130cb6db7f4dd29ae2df61a059166845ddcc0cbda2f80c83becb0cf78",
+      "vendored": "8406f12130cb6db7f4dd29ae2df61a059166845ddcc0cbda2f80c83becb0cf78"
+    },
+    "apps/web/src/components/wrapped/city.ts": {
+      "upstream": "731d3af09004e1f4d728f48b0abfec8bbe4bf5f641e132991178cb5bab0e47ba",
+      "vendored": "731d3af09004e1f4d728f48b0abfec8bbe4bf5f641e132991178cb5bab0e47ba"
+    },
+    "apps/web/src/components/wrapped/families.tsx": {
+      "upstream": "caead66c6b30b9ef84cc48277d90b0fae60dc7689ff628bdf16fda32f3d82c0a",
+      "vendored": "caead66c6b30b9ef84cc48277d90b0fae60dc7689ff628bdf16fda32f3d82c0a"
+    },
+    "apps/web/src/components/wrapped/format.ts": {
+      "upstream": "1d8aa359f43b581cdea7e692b975a21f0e08e53186b7a1c72f4594da7a3e4f90",
+      "vendored": "1d8aa359f43b581cdea7e692b975a21f0e08e53186b7a1c72f4594da7a3e4f90"
+    },
+    "apps/web/src/components/wrapped/laps.ts": {
+      "upstream": "0ee91eb0e04f06b7ffee77fd83812ae3bcb043a33ff554634837f7d2bf199277",
+      "vendored": "0ee91eb0e04f06b7ffee77fd83812ae3bcb043a33ff554634837f7d2bf199277"
+    },
+    "apps/web/src/components/wrapped/machineArt.tsx": {
+      "upstream": "98d8824506951bdc4d7904a1d6d1618d0b470af7cb798a1dfd10eb1b475541b7",
+      "vendored": "98d8824506951bdc4d7904a1d6d1618d0b470af7cb798a1dfd10eb1b475541b7"
+    },
+    "apps/web/src/components/wrapped/mobileWrappedEntry.tsx": {
+      "upstream": "0dfd1b1c31fa97d9e783c81485dd2f33abecb21e8f260c9b23f3f0ea69db4ded",
+      "vendored": "0dfd1b1c31fa97d9e783c81485dd2f33abecb21e8f260c9b23f3f0ea69db4ded"
+    },
+    "apps/web/src/components/wrapped/mobileWrappedUtilsShim.ts": {
+      "upstream": "0f7afc12269f570506d8745e24a25891a545e192fef7954b6a96c6ef9fe734b3",
+      "vendored": "0f7afc12269f570506d8745e24a25891a545e192fef7954b6a96c6ef9fe734b3"
+    },
+    "apps/web/src/components/wrapped/scene.ts": {
+      "upstream": "5085a766371f045ce7259753a3c075569ea5e4b3e7fcc0cc755e9f9303686a7e",
+      "vendored": "5085a766371f045ce7259753a3c075569ea5e4b3e7fcc0cc755e9f9303686a7e"
+    },
+    "apps/web/src/components/wrapped/shareCard.ts": {
+      "upstream": "128e5b3f6439ca92a1c00fc1d00e2fe8767720f8b67cf1af8995cbbb14f2107d",
+      "vendored": "128e5b3f6439ca92a1c00fc1d00e2fe8767720f8b67cf1af8995cbbb14f2107d"
+    },
+    "apps/web/src/components/wrapped/slides.tsx": {
+      "upstream": "40ab92ab53b139564bd3c12611735815334c7f79cdad19e8d914d7d7ebdf095e",
+      "vendored": "40ab92ab53b139564bd3c12611735815334c7f79cdad19e8d914d7d7ebdf095e"
+    },
+    "apps/web/src/components/wrapped/stage.tsx": {
+      "upstream": "d2f33d01e56216de7d055f33983dd8bc449addc5a6f3069fcbeefe7e1cee0347",
+      "vendored": "d2f33d01e56216de7d055f33983dd8bc449addc5a6f3069fcbeefe7e1cee0347"
+    },
+    "apps/web/src/components/wrapped/styles.ts": {
+      "upstream": "a3b149e8ad956a655d8d7c4ccc3e270abaaa33aedf832d0f5a1b6684dbe52efb",
+      "vendored": "a3b149e8ad956a655d8d7c4ccc3e270abaaa33aedf832d0f5a1b6684dbe52efb"
+    },
+    "apps/web/src/components/wrapped/thread.ts": {
+      "upstream": "7e8fbe7af4009621a6a99a30db80b94ff0526c221bd8f35cf2f2329d8b65f013",
+      "vendored": "7e8fbe7af4009621a6a99a30db80b94ff0526c221bd8f35cf2f2329d8b65f013"
+    },
+    "apps/web/src/components/wrapped/titles.ts": {
+      "upstream": "a72a127df6129d15b793804f27b9dde2f3d3345d1a273a31618b172c8442f49d",
+      "vendored": "a72a127df6129d15b793804f27b9dde2f3d3345d1a273a31618b172c8442f49d"
+    },
+    "apps/web/src/components/wrapped/WrappedStory.tsx": {
+      "upstream": "04d711245db42a4b41594a043f8ca85ebc68d1a54175f03d744804b18ce8fbf6",
+      "vendored": "04d711245db42a4b41594a043f8ca85ebc68d1a54175f03d744804b18ce8fbf6"
+    },
+    "apps/web/src/components/ui/button.tsx": {
+      "upstream": "e317ef5fc06b5bb86a5281618bdf375742a1aee6b6a5fe6f2d3874c5b9c93543",
+      "vendored": "e317ef5fc06b5bb86a5281618bdf375742a1aee6b6a5fe6f2d3874c5b9c93543"
+    },
+    "apps/web/src/components/logoPaths.ts": {
+      "upstream": "a821a8a583ca5f5d0483c428d8009a14712dd414cd555a129b4ac4b0180f295c",
+      "vendored": "a821a8a583ca5f5d0483c428d8009a14712dd414cd555a129b4ac4b0180f295c"
+    },
+    "apps/web/src/components/t3WordmarkPath.ts": {
+      "upstream": "7f62197a3caf509d31af632264612503807797c09d47cb6fab4a924268361a92",
+      "vendored": "7f62197a3caf509d31af632264612503807797c09d47cb6fab4a924268361a92"
+    },
+    "apps/web/src/env.ts": {
+      "upstream": "273fc7be51a9fbc67e4b156e490c4051ab16cc2eb09e5938ccf2c9378875614b",
+      "vendored": "273fc7be51a9fbc67e4b156e490c4051ab16cc2eb09e5938ccf2c9378875614b"
+    },
+    "apps/web/src/hooks/useStableCallback.ts": {
+      "upstream": "d33ecfbac52ed88ab0d034a020874a8f523d9da1505b258671807af30cc423ba",
+      "vendored": "d33ecfbac52ed88ab0d034a020874a8f523d9da1505b258671807af30cc423ba"
+    },
+    "apps/web/src/lib/observeResize.ts": {
+      "upstream": "513d207eb83eb5937beda20debd4aa4c4bef50dd86cb82dc4f5c68ec6b06cca2",
+      "vendored": "513d207eb83eb5937beda20debd4aa4c4bef50dd86cb82dc4f5c68ec6b06cca2"
+    },
+    "apps/mobile/src/features/wrapped/wrappedWebBundle.generated.json": {
+      "upstream": "95edee38a0f9a81d0507e171b8727b86623b59c2dd2193ff83813241f1ce5fed",
+      "vendored": "95edee38a0f9a81d0507e171b8727b86623b59c2dd2193ff83813241f1ce5fed"
+    },
+    "apps/server/src/usage/usageAggregation.ts": {
+      "upstream": "0b36bca7b51403b5a6481205424fa2dcbc9723f3ac9ad4e13474c4752d7ef1ee",
+      "vendored": "0b36bca7b51403b5a6481205424fa2dcbc9723f3ac9ad4e13474c4752d7ef1ee"
+    },
+    "apps/server/src/usage/usageAggregation.test.ts": {
+      "upstream": "0b36325e2a20a064c3ac0ef88c97f40a2a71552c690c62a71219d963a5e41fc2",
+      "vendored": "0b36325e2a20a064c3ac0ef88c97f40a2a71552c690c62a71219d963a5e41fc2"
+    },
+    "apps/server/src/provider/Drivers/antigravityUsageReader.ts": {
+      "upstream": "603dbe4a799222821670576b7e7ec559d6d2a000d548eb239f6d0ea46d5b7ca8",
+      "vendored": "603dbe4a799222821670576b7e7ec559d6d2a000d548eb239f6d0ea46d5b7ca8"
+    }
+  }
+}
